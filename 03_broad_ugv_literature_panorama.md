@@ -50,7 +50,7 @@ flowchart LR
   * **Remonda, Xi, Nicklas Hansen (TD-MPC2 作者) et al., 2026.10** (*PIA: Simulation Priors for Rapid Adaptation in Model-Based RL*, [arXiv:2610.26757](https://arxiv.org/abs/2610.26757)) `[FULLTEXT]`：用低保真仿真轨迹预训练 TD-MPC2 潜世界模型，上真实赛车后通过不确定性惩罚与在线微调，几圈内适应完全陌生的赛道抓地力变化。
   * **作者在 Sec. VIII Limitations 原话留下的两大空白**：① *“对复杂机载传感器（如 LiDAR/深度图）输入下的跨仿真适应尚未解决”*；② *“目前仅处理静态路面摩擦变化，未考虑存在动态对手（opponents on track）等外部强随机扰动”*。
   * **Siegert et al. (ETH Zurich), 2026** (*Continual-RL on RoboRacer*, [arXiv:2607.24320](https://arxiv.org/abs/2607.24320))：在小型高速轮式车上做持续强化学习适应地面变化。
-* **为什么极契合许越丛老师**：这个方向的核心关键词就是 **Domain / Test-Time / Online Adaptation + World Model**，完全踩在许老师发过两篇 TPAMI 和多篇 RA-L 的主航道上！
+* **为什么极契合Dr. Xu Yuecong**：这个方向的核心关键词就是 **Domain / Test-Time / Online Adaptation + World Model**，完全踩在许老师发过两篇 TPAMI 和多篇 RA-L 的主航道上！
 
 ---
 

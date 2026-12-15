@@ -1,7 +1,7 @@
 # NUS MSc CEG 科研预研与选题文献档案库 (`msc_research_survey`)
 
 - **研究者**：张方宇 (Zhang Fangyu, NUS MSc in Computer Engineering)
-- **导师**：许岳聪老师 (Dr. Xu Yuecong, NUS ECE)
+- **导师**：Dr. Xu Yuecong (许悦聪, NUS ECE)
 - **依托软硬件资产**：
   - `27_sim`：1 kHz MuJoCo 物理仿真（含超级电容充放电、功率限幅与级联 PID 动力学）+ Godot 4 + ROS 2 / Gymnasium 接口
   - `27_aimbot_software`：主动云台视觉 + 11 维 EKF + TinyMPC (Jetson Orin NX)
@@ -25,3 +25,7 @@
    - 跳出局部视角的 **2025–2026 具身智能与机器人上层算法六大主流浪潮全景**（新增 100+ 篇检索 + 6 篇最新全文拆解：含 `MeTAPlan`、`ShiftWM-Bench`、`CALI`、`DoomShift`、`Battery-Aware Agile RL`、`LoGo`）、**“有限爆发功率/能量预算”机制审稿人评估**，以及 **四大候选创新方向横向对比矩阵**。
 7. **[07_stage4_chinese_proposal_and_xu_playbook.md](./07_stage4_chinese_proposal_and_xu_playbook.md)** 🎯 **立项汇报终稿（面谈直接可用）**
    - “一主两备”中文科研立项大纲（主推方案 A：能量与动力学感知的解耦博弈潜世界模型；备选旋钮 B：反事实 TTA 潜世界模型；备选旋钮 D：贴合 SN 106 的可控行为风格反应式世界模型）、10 分钟面谈开场话术、6 个导师高频尖锐追问满分应答卡，以及约见消息模板。
+8. **[08_supervisor_ppt_outline_and_paper_guide.md](./08_supervisor_ppt_outline_and_paper_guide.md)** 📊 **导师汇报 PPT（v1）配套大纲与论文截图贴图指南**
+   - 对应可编辑演示文稿 **[MSc_Research_Proposal_Pitch_DrXu_v1.pptx](./MSc_Research_Proposal_Pitch_DrXu_v1.pptx)**（14 页，以方向 1“仿真先验世界模型 + 真车快速在线自适应”为主推，方向 2“未知/遮挡空间 3D 激光世界模型”与方向 3“物理闭环对抗安全考官”为备选；含 5 张高清架构/定位/甘特/2027 投稿时间轴图、全页演讲者备注与论文截图预留框）。
+9. **[09_systematic_paper_reading_guide.md](./09_systematic_paper_reading_guide.md)** 📚 **系统化论文阅读指南（精读 + 泛读 3 周路线图）**
+   - 精选 9 篇必啃精读 + 18 篇拓宽泛读（共 27 篇 API 核验顶会文献），按 Phase 0–3 循序渐进排布；每篇给出阅读重点、必带问题（Reading Questions）、PPT 截图位与 6 行结构化读书笔记模板。
