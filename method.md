@@ -7,19 +7,12 @@ Meta-World：机械臂操作，推动、抓取、开门、装配等任务。
 ManiSkill2：复杂物体操作抓取物体、操作不同形状的物品。
 MyoSuite：肌肉骨骼控制，模拟肌肉驱动系统的复杂连续控制。
 仿真是先验信息
+算法实验的场景：机械臂抓取，灵巧手，机器狗平衡，轮腿平衡
+Benchmark： ShiftWM-Bench with four task-specific event families: actuator scaling in Reacher功率变化, contact friction in PushT接触面摩擦, action-mapping rotation in Cube漂移校准（旋转映射）, and command delay in TwoRoom控制通信链的延迟.
 
 
 
 
-https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6891338&utm_source=chatgpt.com
-
-# **一、先理解这篇论文的核心贡献**
-
-对应原文 Section 1、Section 4，PDF 第 1–4、12–14 页
-
-作者认为，世界模型领域当前最大的混乱来自：**大家用同一个名字描述了很多本质上不同的东西。**
-
-例如：
 
 | 代表方法      | 它实际在做什么                  |
 | --------- | ------------------------ |
