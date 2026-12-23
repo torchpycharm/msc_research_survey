@@ -20,11 +20,11 @@
    - Zero fabricated citations. Explicitly distinguish `[FULLTEXT-VERIFIED]` vs `[ABS-VERIFIED]`.
    - Maintain an objective, critical top-venue reviewer perspective (ICRA / IROS / IEEE RA-L / CoRL / NeurIPS / ICLR) and confirm step-by-step with the user.
 
-## 3. Current Progress & Key Files
-- Read `README.md` first for the chronological document index (`01` through `07`).
-- **Latest Macro Panorama**: `06_macro_mainstream_embodied_ai_and_innovation_assessment.md` (6 mainstream 2025–2026 waves + 4 candidate innovation directions).
-- **Latest Supervisor Pitch & Proposal Outline**: `07_stage4_chinese_proposal_and_xu_playbook.md`
-  - **Primary A**: Energy- & Dynamics-Aware Disentangled Latent World Models for Partially Observable Multi-Robot Reach-Avoid Games (90% `27_sim` benchmark + 10% single `Mid-360` Sentry vs. human-RC Swerve Infantry zero-collision demo).
-  - **Backup B**: Counterfactual Test-Time Adaptation (TTA) of Latent World Models under Within-Episode Shifts (single-robot hardware validation).
-  - **Backup D**: Controllable Behavior-Style Reactive World Models (embodied physics bridge to Dr. Xu's SN 106).
+## 3. Current Progress & Key Files (Updated 2026-12-24 — Post-Meeting Lock-in)
+- Read `README.md` first for the chronological document index (`01` through `10`).
+- **ACTIVE SINGLE SOURCE OF TRUTH (Locked-in Direction A for IROS 2027)**: `09_systematic_paper_reading_guide.md`
+  - **Supervisor Decision (Dec 21 Weekly Meeting)**: Officially locked in **Direction A — Physics-Residual Latent World Models with Anti-Forgetting Continual Adaptation for Over-Actuated 4WID-4WIS Wheeled Robots under Power-Buffer and Friction Limits**, targeting **IEEE IROS 2027 (hard submission deadline: `2027-03-01`)**.
+  - **Execution Codebase & Guardrails**: Reuse `/Users/stardust/NUS/robomaster/27_sim` (`27_swervesim_tool` 1 kHz planar swerve/power-envelope + `27_mujocosim_tool` 1 kHz 3D MuJoCo 3.14 & `.venv/bin/python`), placing all new research code cleanly under `/Users/stardust/NUS/robomaster/27_sim/27_swerve_wm/`, logs under `27_sim/runs/iros2027_dir_a/`, and LaTeX/figures under `msc_research_survey/paper_iros2027/`. Strictly respect `27_sim/CLAUDE.md` read-only firmware/BT repo rules and preserve all existing unit tests.
+  - Directions B, C, and D (documented in `10_five_year_critical_review_and_scenario_audit.md` and `MSc_Research_Proposal_DrXu_v4.pptx`) are archived as post-IROS reserve topics.
+- **5-Year Critical Audit & Full-Text Provenance Ledger**: `10_five_year_critical_review_and_scenario_audit.md`
 - **Reference PDFs**: `references/MSc_CEG_Project_Proposals_Term_2610.pdf` and `references/Zhang_Fangyu_Resume.pdf`.

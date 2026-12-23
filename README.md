@@ -27,5 +27,7 @@
    - “一主两备”中文科研立项大纲（主推方案 A：能量与动力学感知的解耦博弈潜世界模型；备选旋钮 B：反事实 TTA 潜世界模型；备选旋钮 D：贴合 SN 106 的可控行为风格反应式世界模型）、10 分钟面谈开场话术、6 个导师高频尖锐追问满分应答卡，以及约见消息模板。
 8. **[08_supervisor_ppt_outline_and_paper_guide.md](./08_supervisor_ppt_outline_and_paper_guide.md)** 📊 **导师汇报 PPT（v1）配套大纲与论文截图贴图指南**
    - 对应可编辑演示文稿 **[MSc_Research_Proposal_Pitch_DrXu_v1.pptx](./MSc_Research_Proposal_Pitch_DrXu_v1.pptx)**（14 页，以方向 1“仿真先验世界模型 + 真车快速在线自适应”为主推，方向 2“未知/遮挡空间 3D 激光世界模型”与方向 3“物理闭环对抗安全考官”为备选；含 5 张高清架构/定位/甘特/2027 投稿时间轴图、全页演讲者备注与论文截图预留框）。
-9. **[09_systematic_paper_reading_guide.md](./09_systematic_paper_reading_guide.md)** 📚 **系统化论文阅读指南（精读 + 泛读 3 周路线图）**
-   - 精选 9 篇必啃精读 + 18 篇拓宽泛读（共 27 篇 API 核验顶会文献），按 Phase 0–3 循序渐进排布；每篇给出阅读重点、必带问题（Reading Questions）、PPT 截图位与 6 行结构化读书笔记模板。
+9. **[09_systematic_paper_reading_guide.md](./09_systematic_paper_reading_guide.md)** 🎯 **阶段性科研预研总结与方向 A（IROS 2027 `2027-03-01` 冲刺）执行总纲（v4 · 多智能体协同底座）**
+   - `12.21` 周会拍板定调后的**当前唯一活跃执行总纲**：总结前期预研闭环成果，正式锁定**方向 A（过驱动 4WID-4WIS 单车在复杂摩擦、功率/超级电容包络约束与局部退化下的半参数潜世界模型及防遗忘持续在线适应）**冲刺 **IROS 2027（`2027-03-01` 截稿）**；包含三大核心贡献数学设计、`/Users/stardust/NUS/robomaster/27_sim` 可复用模块与只读红线契约、67 天倒排甘特门禁、**5 大子 Agent（Orchestrator / `orca`）零冲突并行分工表与一键启动 Prompt**，以及方向 A 全部已核验参考文献库。
+10. **[10_five_year_critical_review_and_scenario_audit.md](./10_five_year_critical_review_and_scenario_audit.md)** 🔥 **近五年（2022–2026）顶会文献批判性重审、盲区审计与立项重构报告（最新必读）**
+   - 基于 2022–2026 五年顶刊顶会拉网（`Nature` / `Science Robotics` / `IEEE T-RO` / `IJRR` / `RSS` / `CoRL` / `CVPR` / `RA-L` + `Dr. Xu Yuecong` 近五年 40 条发表记录与 `SN 106–113` 课题册）及 **24 篇核心论文全文逐页核验（`[FULLTEXT-VERIFIED]`）**，深度复盘前序工作的六大系统性局限（含 `CoSeek`/`CARE`/`EleNav`/`Feel-WM`/`PIA` 等关键事实纠偏）、补齐各方向遗漏的高价值工业/野外场景、新增被雪藏的 **第五大黄金方向（Direction E：独立双轴云台-全向底盘解耦主动感知与持续追踪，盘活 `27_aimbot_software`）**，并给出 3 套升级版冲顶立项方案与 `v4.pptx` 汇报防追问备忘单。
