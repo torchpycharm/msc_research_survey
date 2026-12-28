@@ -1,0 +1,2 @@
+Notified user to review OpenAlex Terms of Use at https://help.openalex.org/ and verify individual paper licenses for any restrictions.
+Timestamp: 2026-12-20T01:32:00+08:00
